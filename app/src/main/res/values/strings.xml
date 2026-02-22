@@ -11,4 +11,5 @@
     <string name="reset_confirmation_no">Não</string>
     <string name="increment_value_label">Valor de ajuste:</string>
     <string name="increment_value_hint">Digite o valor</string>
+    <string name="increment_value_default">1</string>
 </resources>
