@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MyContador</string>
+    <string name="app_title">Contador Interativo</string>
+    <string name="initial_counter_value">0</string>
+    <string name="btn_increase">+</string>
+    <string name="btn_decrease">-</string>
+    <string name="btn_reset">Zerar</string>
+    <string name="reset_confirmation_title">Confirmar Zerar</string>
+    <string name="reset_confirmation_message">Deseja realmente zerar o contador?</string>
+    <string name="reset_confirmation_yes">Sim</string>
+    <string name="reset_confirmation_no">Não</string>
+    <string name="increment_value_label">Valor de ajuste:</string>
+    <string name="increment_value_hint">Digite o valor</string>
+</resources>
